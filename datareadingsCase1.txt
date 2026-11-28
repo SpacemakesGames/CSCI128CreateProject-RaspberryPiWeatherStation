@@ -1,0 +1,8 @@
+{"time": "1:00", "pressure": 1012, "tempC": 3}
+{"time": "2:00", "pressure": 1013, "tempC": 5}
+{"time": "3:00", "pressure": 1013, "tempC": 6}
+{"time": "4:00", "pressure": 1012, "tempC": 4}
+{"time": "5:00", "pressure": 1013, "tempC": 6}
+{"time": "6:00", "pressure": 1013, "tempC": 6}
+{"time": "7:00", "pressure": 1013, "tempC": 7}
+
